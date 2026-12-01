@@ -1,0 +1,35 @@
+# Firefly Night — pixel fireflies drifting through a summer-dark grove
+mode = "dark"
+
+accent = "#c6f05c"
+selection = "#263520"
+muted = "#636f57"
+
+background = "#0a120c"
+dark_background = "#060d08"
+darker_background = "#040904"
+lighter_background = "#1a2618"
+
+foreground = "#e9f2d9"
+dark_foreground = "#6d7b60"
+light_foreground = "#cfdcb5"
+bright_foreground = "#f8ffe9"
+
+red = "#ff6f61"
+yellow = "#ffe066"
+orange = "#ffb347"
+green = "#9fd85a"
+cyan = "#79d7c2"
+blue = "#82a9e6"
+magenta = "#d98ce8"
+brown = "#8b6f45"
+
+bright_red = "#ff8d80"
+bright_yellow = "#fff0a0"
+bright_green = "#bce87c"
+bright_cyan = "#9ae6d6"
+bright_blue = "#a3c1f0"
+bright_magenta = "#e8aaf2"
+
+# Active window border: moss green into firefly glow into warm yellow.
+hyprland_active_border = "#9fd85a #c6f05c #ffe066"

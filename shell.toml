@@ -1,0 +1,35 @@
+# Firefly Night — dark, flat surfaces with chunky 2px borders.
+# Sections not listed here fall back to the foundational palette.
+
+[bar]
+background       = "#060d08"
+background-alpha = 0.92
+text             = "#e9f2d9"
+active           = "#c6f05c"
+scale-with-font  = true
+size-horizontal  = 28
+size-vertical    = 30
+
+[popups]
+background       = "#0a120c"
+background-alpha = 1.0
+text             = "#e9f2d9"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+border-width     = 2
+
+[notifications]
+background       = "#0a120c"
+background-alpha = 1.0
+text             = "#e9f2d9"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+border-width     = 2
+countdown        = "#c6f05c"
+
+[tooltip]
+background       = "#0a120c"
+background-alpha = 1.0
+text             = "#e9f2d9"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
